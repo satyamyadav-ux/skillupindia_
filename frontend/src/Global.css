@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  color: #1A1A2E;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --orange: #FF6B35;
+  --navy: #1A1A2E;
+  --grey-bg: #F8F8F8;
+  --orange-light: #FFF4F0;
+  --green: #22C55E;
+  --border: #EEEEEE;
+  --muted: #6B7280;
+}
+
+/* Layout */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+  padding: 16px 0;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 500;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.nav-links a:hover {
+  color: var(--orange);
+}
+
+.nav-get-started {
+  background: var(--orange);
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.admin-link {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* Buttons */
+button,
+.btn {
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--navy);
+  padding: 10px 26px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.btn-outline-orange {
+  border: 2px solid var(--orange);
+  background: transparent;
+  color: var(--orange);
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+
+.btn-outline-orange:hover,
+.filter-btn.active,
+.filter-cat.active {
+  background: var(--orange);
+  color: white;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Grid */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+/* Flex utilities */
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Badge */
+.badge-pill {
+  background: var(--orange-light);
+  color: var(--orange);
+  padding: 6px 16px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Footer */
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 48px 0 24px;
+  margin-top: 60px;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Career Quiz */
+.interest-card.active,
+.strength-card.active {
+  background: var(--orange);
+  color: white;
+  border-color: var(--orange);
+}
+
+/* Progress */
+.progress-bar {
+  background: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.progress-fill {
+  background: var(--orange);
+  padding: 8px;
+  color: white;
+  text-align: center;
+  border-radius: 20px;
+}
+
+/* Avatar */
+.avatar-circle {
+  background: var(--navy);
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    padding: 24px 0;
+    gap: 16px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  h1 {
+    font-size: 36px !important;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+}
